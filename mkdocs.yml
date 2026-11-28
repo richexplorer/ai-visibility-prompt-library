@@ -1,0 +1,8 @@
+site_name: AI Visibility Prompt Library
+site_url: https://fenn-sh-ai-visibility.readthedocs.io/
+repo_url: https://github.com/richexplorer/ai-visibility-prompt-library
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Weekly tracking sheet: weekly-tracking.md
