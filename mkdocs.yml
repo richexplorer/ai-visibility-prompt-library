@@ -1,5 +1,5 @@
 site_name: AI Visibility Prompt Library
-site_url: https://fenn-sh-ai-visibility.readthedocs.io/
+site_url: https://fennsh-ai-visibility-prompt-library.readthedocs.io/en/latest/
 repo_url: https://github.com/richexplorer/ai-visibility-prompt-library
 theme:
   name: readthedocs
